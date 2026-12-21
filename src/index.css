@@ -143,6 +143,88 @@
   min-height: 14.5rem;
 }
 
+.home-work-feature {
+  background:
+    linear-gradient(180deg, #ffffff 0%, #f4f7fa 18%, #eef3f8 82%, #ffffff 100%);
+  padding: 1.75rem 0 2.15rem;
+}
+
+.home-work-feature__inner {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.home-work-feature__stage {
+  position: relative;
+  padding: 0.7rem 0.2rem 1.05rem 0.7rem;
+  filter: drop-shadow(0 14px 22px rgba(17, 24, 39, 0.16));
+}
+
+.home-work-feature__offset {
+  position: absolute;
+  inset: 1.15rem 0 0 0;
+  background: linear-gradient(128deg, #1c75bc 0%, #155d96 58%, #111827 100%);
+  clip-path: polygon(0 8%, 100% 0, 100% 92%, 0 100%);
+  box-shadow: 0 18px 34px rgba(21, 93, 150, 0.18);
+}
+
+.home-work-feature__panel {
+  overflow: hidden;
+  clip-path: polygon(0 4.5%, 100% 0, 100% 95.5%, 0 100%);
+  aspect-ratio: 16 / 9;
+}
+
+.home-section-rule {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  margin-top: 0.85rem;
+}
+
+.home-section-rule::before,
+.home-section-rule::after {
+  content: '';
+  display: block;
+  height: 2px;
+  background: #1c75bc;
+}
+
+.home-section-rule::before {
+  width: 1.65rem;
+}
+
+.home-section-rule::after {
+  width: 0.55rem;
+  opacity: 0.55;
+}
+
+.home-section-rule--on-dark::before,
+.home-section-rule--on-dark::after {
+  background: #7eb6e0;
+}
+
+.home-card {
+  position: relative;
+  border-radius: 0.7rem;
+}
+
+.home-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: #1c75bc;
+  z-index: 2;
+}
+
+.home-card--on-dark::before {
+  background: #7eb6e0;
+}
+
 .home-cinematic__plane {
   inset: 0;
   transform: scale(1.03);
@@ -178,6 +260,52 @@
 
   .home-cinematic {
     min-height: 12.5rem;
+  }
+
+  .home-work-feature {
+    padding: 1.15rem 0 1.45rem;
+  }
+
+  .home-work-feature__inner {
+    padding: 0 0.85rem;
+  }
+
+  .home-work-feature__stage {
+    padding: 0.45rem 0.1rem 0.8rem 0.45rem;
+  }
+
+  .home-work-feature__offset {
+    inset: 0.85rem 0 0 0;
+    clip-path: polygon(0 6%, 100% 0, 100% 94%, 0 100%);
+  }
+
+  .home-work-feature__panel {
+    clip-path: polygon(0 3.5%, 100% 0, 100% 96.5%, 0 100%);
+    aspect-ratio: 16 / 10;
+  }
+}
+
+@media (min-width: 640px) {
+  .home-work-feature {
+    padding: 2.15rem 0 2.6rem;
+  }
+
+  .home-work-feature__inner {
+    padding: 0 1.5rem;
+  }
+
+  .home-work-feature__panel {
+    aspect-ratio: 21 / 9;
+  }
+}
+
+@media (min-width: 1024px) {
+  .home-work-feature__inner {
+    padding: 0 2rem;
+  }
+
+  .home-work-feature__panel {
+    aspect-ratio: 2.45 / 1;
   }
 }
 

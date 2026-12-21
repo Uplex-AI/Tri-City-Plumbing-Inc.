@@ -24,7 +24,7 @@ export function UrgencyGuide({ phoneDisplay, phoneHref, onBook }: { phoneDisplay
                 type="button"
                 aria-pressed={selected}
                 onClick={() => setKind(option.kind)}
-                className={`rounded-2xl border px-3 py-3 text-left ${
+                className={`rounded-lg border px-3 py-3 text-left ${
                   selected ? 'border-[#1C75BC] bg-[#F4F7FA]' : 'border-[#E6EDF3] bg-white hover:border-[#1C75BC]'
                 }`}
               >
