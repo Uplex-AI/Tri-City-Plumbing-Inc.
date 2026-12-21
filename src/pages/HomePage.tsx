@@ -229,7 +229,7 @@ export function HomePage({ settings, services, faqs }: HomePageProps) {
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight">
               Plumbing for the house and the building
             </h2>
-            <div className="mx-auto mt-3 w-16 h-1 bg-[#1C75BC] rounded-full" aria-hidden="true" />
+            <div className="home-section-rule home-section-rule--on-dark" aria-hidden="true" />
             <p className="mt-4 text-base text-blue-100">
               Drains, leaks, water heaters, and sump pumps from the Arnold St shop. The visit is quoted from what is failing.
             </p>
@@ -243,7 +243,7 @@ export function HomePage({ settings, services, faqs }: HomePageProps) {
                 <StaggerItem key={svc.id} className="h-full">
                   <Link
                     to={svc.slug}
-                    className="group h-full flex flex-col bg-white rounded-2xl border border-white/15 shadow-lg overflow-hidden hover:border-[#1C75BC] hover:shadow-xl hover:-translate-y-1 hover:scale-[1.02] transition-all duration-300 ease-out"
+                    className="home-card home-card--on-dark group h-full flex flex-col bg-white border border-white/15 shadow-lg overflow-hidden hover:border-[#1C75BC] hover:shadow-xl hover:-translate-y-1 hover:scale-[1.02] transition-all duration-300 ease-out"
                   >
                     <div className="aspect-[4/3] overflow-hidden bg-slate-100">
                       <ResilientImage
@@ -278,11 +278,16 @@ export function HomePage({ settings, services, faqs }: HomePageProps) {
         </div>
       </section>
 
-      {/* Cinematic work strip: company footage, no extra claims */}
-      <section className="relative bg-[#111827] overflow-hidden" aria-label="Residential plumbing work">
-        <div className="home-cinematic aspect-[16/9] sm:aspect-[21/9] lg:aspect-[2.6/1]">
-          <HeroLoop poster={IMAGE_ASSETS.heroPoster} />
-          <div className="absolute inset-0 home-cinematic-scrim" aria-hidden="true" />
+      {/* Contained work panel: same footage as the hero, presented as a designed feature */}
+      <section className="home-work-feature" aria-label="Residential plumbing work">
+        <div className="home-work-feature__inner">
+          <div className="home-work-feature__stage">
+            <div className="home-work-feature__offset" aria-hidden="true" />
+            <div className="home-cinematic home-work-feature__panel">
+              <HeroLoop poster={IMAGE_ASSETS.heroPoster} />
+              <div className="absolute inset-0 home-cinematic-scrim" aria-hidden="true" />
+            </div>
+          </div>
         </div>
       </section>
 
@@ -296,7 +301,7 @@ export function HomePage({ settings, services, faqs }: HomePageProps) {
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight">
               More of the work
             </h2>
-            <div className="mx-auto mt-3 w-16 h-1 bg-[#1C75BC] rounded-full" aria-hidden="true" />
+            <div className="home-section-rule home-section-rule--on-dark" aria-hidden="true" />
             <p className="mt-4 text-base text-blue-100">
               Water heaters, sump pumps, and NOVO water treatment. Same crew, same phone line.
             </p>
@@ -306,7 +311,7 @@ export function HomePage({ settings, services, faqs }: HomePageProps) {
             <StaggerItem>
               <Link
                 to="/water-heaters"
-                className="group h-full block relative rounded-2xl overflow-hidden border border-white/15 bg-white shadow-lg hover:border-[#1C75BC] hover:shadow-xl hover:-translate-y-1 hover:scale-[1.02] transition-all duration-300 ease-out"
+                className="home-card home-card--on-dark group h-full block relative overflow-hidden border border-white/15 bg-white shadow-lg hover:border-[#1C75BC] hover:shadow-xl hover:-translate-y-1 hover:scale-[1.02] transition-all duration-300 ease-out"
               >
                 <div className="aspect-[16/10] overflow-hidden">
                   <ResilientImage
@@ -329,7 +334,7 @@ export function HomePage({ settings, services, faqs }: HomePageProps) {
             <StaggerItem>
               <Link
                 to="/sump-pumps"
-                className="group h-full block relative rounded-2xl overflow-hidden border border-white/15 bg-white shadow-lg hover:border-[#1C75BC] hover:shadow-xl hover:-translate-y-1 hover:scale-[1.02] transition-all duration-300 ease-out"
+                className="home-card home-card--on-dark group h-full block relative overflow-hidden border border-white/15 bg-white shadow-lg hover:border-[#1C75BC] hover:shadow-xl hover:-translate-y-1 hover:scale-[1.02] transition-all duration-300 ease-out"
               >
                 <div className="aspect-[16/10] overflow-hidden">
                   <ResilientImage
@@ -352,7 +357,7 @@ export function HomePage({ settings, services, faqs }: HomePageProps) {
             <StaggerItem>
               <Link
                 to="/water-treatment"
-                className="group h-full block relative rounded-2xl overflow-hidden border border-white/15 bg-white shadow-lg hover:border-[#1C75BC] hover:shadow-xl hover:-translate-y-1 hover:scale-[1.02] transition-all duration-300 ease-out"
+                className="home-card home-card--on-dark group h-full block relative overflow-hidden border border-white/15 bg-white shadow-lg hover:border-[#1C75BC] hover:shadow-xl hover:-translate-y-1 hover:scale-[1.02] transition-all duration-300 ease-out"
               >
                 <div className="aspect-[16/10] overflow-hidden">
                   <ResilientImage
@@ -382,10 +387,10 @@ export function HomePage({ settings, services, faqs }: HomePageProps) {
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#111827] tracking-tight">
               Why people call this shop
             </h2>
-            <div className="mx-auto mt-3 w-16 h-1 bg-[#1C75BC] rounded-full" aria-hidden="true" />
+            <div className="home-section-rule" aria-hidden="true" />
           </ScrollReveal>
 
-          <ScrollReveal className="mb-10 overflow-hidden rounded-2xl border border-slate-200">
+          <ScrollReveal className="mb-10 overflow-hidden rounded-lg border border-slate-200">
             <ResilientImage
               src={IMAGE_ASSETS.teamVan}
               alt="A technician arriving at a residence with a toolbox"
@@ -395,7 +400,7 @@ export function HomePage({ settings, services, faqs }: HomePageProps) {
 
           <StaggerGroup className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
             <StaggerItem className="h-full">
-              <div className="h-full rounded-2xl bg-white border border-slate-200 p-6 sm:p-7 flex flex-col justify-between gap-5 hover:border-[#155D96]/45 hover:-translate-y-1 hover:scale-[1.03] hover:shadow-md transition-all duration-300 ease-out">
+              <div className="home-card h-full bg-white border border-slate-200 p-6 sm:p-7 flex flex-col justify-between gap-5 hover:border-[#155D96]/45 hover:-translate-y-1 hover:scale-[1.03] hover:shadow-md transition-all duration-300 ease-out">
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
                     <div className="w-11 h-11 rounded-xl bg-blue-50 text-[#155D96] flex items-center justify-center">
@@ -417,7 +422,7 @@ export function HomePage({ settings, services, faqs }: HomePageProps) {
             </StaggerItem>
 
             <StaggerItem className="h-full">
-              <div className="h-full rounded-2xl bg-white border border-slate-200 p-6 sm:p-7 flex flex-col justify-between gap-5 hover:border-[#155D96]/45 hover:-translate-y-1 hover:scale-[1.03] hover:shadow-md transition-all duration-300 ease-out">
+              <div className="home-card h-full bg-white border border-slate-200 p-6 sm:p-7 flex flex-col justify-between gap-5 hover:border-[#155D96]/45 hover:-translate-y-1 hover:scale-[1.03] hover:shadow-md transition-all duration-300 ease-out">
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
                     <div className="w-11 h-11 rounded-xl bg-blue-50 text-[#155D96] flex items-center justify-center">
@@ -439,7 +444,7 @@ export function HomePage({ settings, services, faqs }: HomePageProps) {
             </StaggerItem>
 
             <StaggerItem className="h-full">
-              <div className="h-full rounded-2xl bg-white border border-slate-200 p-6 sm:p-7 flex flex-col justify-between gap-5 hover:border-[#155D96]/45 hover:-translate-y-1 hover:scale-[1.03] hover:shadow-md transition-all duration-300 ease-out">
+              <div className="home-card h-full bg-white border border-slate-200 p-6 sm:p-7 flex flex-col justify-between gap-5 hover:border-[#155D96]/45 hover:-translate-y-1 hover:scale-[1.03] hover:shadow-md transition-all duration-300 ease-out">
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
                     <div className="w-11 h-11 rounded-xl bg-blue-50 text-[#155D96] flex items-center justify-center">
@@ -461,7 +466,7 @@ export function HomePage({ settings, services, faqs }: HomePageProps) {
             </StaggerItem>
 
             <StaggerItem className="h-full">
-              <div className="h-full rounded-2xl bg-white border border-slate-200 p-6 sm:p-7 flex flex-col justify-between gap-5 hover:border-[#155D96]/45 hover:-translate-y-1 hover:scale-[1.03] hover:shadow-md transition-all duration-300 ease-out">
+              <div className="home-card h-full bg-white border border-slate-200 p-6 sm:p-7 flex flex-col justify-between gap-5 hover:border-[#155D96]/45 hover:-translate-y-1 hover:scale-[1.03] hover:shadow-md transition-all duration-300 ease-out">
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
                     <div className="w-11 h-11 rounded-xl bg-blue-50 text-[#155D96] flex items-center justify-center">
@@ -520,7 +525,7 @@ export function HomePage({ settings, services, faqs }: HomePageProps) {
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#111827] tracking-tight">
               Frequently Asked Questions
             </h2>
-            <div className="mx-auto mt-3 w-16 h-1 bg-[#1C75BC] rounded-full" aria-hidden="true" />
+            <div className="home-section-rule" aria-hidden="true" />
           </ScrollReveal>
 
           <ScrollReveal delay={0.05}>
@@ -528,7 +533,7 @@ export function HomePage({ settings, services, faqs }: HomePageProps) {
               {homeFaqs.map((faq) => {
                 const isOpen = openFaqId === faq.id;
                 return (
-                  <div key={faq.id} className="rounded-xl border border-slate-200 bg-[#fafafa] overflow-hidden">
+                  <div key={faq.id} className="rounded-lg border border-slate-200 border-l-[3px] border-l-[#1C75BC] bg-[#fafafa] overflow-hidden">
                     <button
                       type="button"
                       aria-expanded={isOpen}
